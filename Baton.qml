@@ -1,6 +1,7 @@
 import QtQuick
 import Quickshell
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 import "Model.js" as Model
 import "Countries.js" as Countries
@@ -14,8 +15,8 @@ BarWidget {
   readonly property bool shareRegion: Model.asBool(setting("shareRegion", true), true)
   readonly property bool soundEnabled: Model.asBool(setting("sound", true), true)
   readonly property bool showCounter: Model.asBool(setting("showCounter", true), true)
-  readonly property color foreground: root.bar ? root.bar.barForeground : Color.foreground
-  readonly property color accent: root.bar ? root.bar.urgent : Color.accent
+  readonly property color foreground: root.bar ? root.bar.barForeground : Commons.Color.foreground
+  readonly property color accent: root.bar ? root.bar.urgent : Commons.Color.accent
   property bool cardPinned: false
   property bool hoverCardOpen: false
   implicitWidth: button.implicitWidth
